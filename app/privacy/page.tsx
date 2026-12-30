@@ -1,0 +1,13 @@
+import { pageMetadata } from "@/lib/seo";
+import {SubPageShell,PageHero} from "@/components/SubPage";
+export const metadata = pageMetadata("/privacy", 'Privacy Policy | Devomatic', 'Read how Devomatic handles information shared through website visits, enquiries and business communications.');
+const sections=[
+["Information you provide","If you contact Devomatic, we may receive the details you choose to share, such as your name, business email, company, phone number and project requirements."],
+["How information is used","We use enquiry information to respond to you, understand project requirements, prepare proposals, arrange meetings and provide requested services. We do not sell personal information."],
+["Service providers and international processing","If you engage Devomatic, information may be processed by service providers used for hosting, communication, scheduling, analytics or project delivery. Some providers may process information in other countries. Appropriate safeguards should be assessed for the services and jurisdictions involved."],
+["Retention and security","Information should be retained only for legitimate business, contractual, legal or security purposes and protected with appropriate access controls. No online service can guarantee absolute security."],
+["Your choices and requests","You may request access, correction or deletion of personal information, subject to applicable law and legitimate record-keeping obligations. Contact contact@devomatic.in to make a request."],
+["Children","Devomatic's services are intended for businesses and adults. The website is not designed to collect personal information from children."],
+["Changes to this policy","This policy may be updated as the website, services and legal requirements change. The current version will be published on this page."]
+]
+export default function Privacy(){return <SubPageShell><PageHero eyebrow="LEGAL / PRIVACY" number="18" title="Your information." accent="Handled responsibly." description="This page explains the general approach to information shared with Devomatic through its website and business communications."/><article className="legal-body"><p className="legal-updated">Last updated: December 29, 2026</p>{sections.map(([h,p],i)=><section key={h}><span>0{i+1}</span><div><h2>{h}</h2><p>{p}</p></div></section>)}<p className="legal-disclaimer">This is a general website privacy notice, not a substitute for a jurisdiction-specific legal review. Before production, confirm the actual analytics, hosting, email, form, scheduling and CRM providers used by Devomatic and update this policy to match the real data flows.</p></article></SubPageShell>}

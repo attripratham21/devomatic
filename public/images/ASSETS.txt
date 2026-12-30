@@ -1,0 +1,4 @@
+Generated Devomatic visual assets are stored in this folder. Replace concept images with approved product and portfolio screenshots where indicated.
+hero-floating-sculpture.png — generated cinematic emerald-glass and chrome floating product sculpture used in the immersive homepage hero.
+
+hero-floating-sculpture.png — generated cinematic emerald-glass and chrome floating product sculpture used in the immersive homepage hero.
